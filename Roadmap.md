@@ -65,24 +65,47 @@ The template currently supports:
 
 ---
 
-## Roadmap Timeline (Suggested)
+## Roadmap Timeline
+
+> **Note**: This timeline assumes ~1 hour of development per week.
 
 ```mermaid
 gantt
-    title TODO-to-Issues Roadmap
-    dateFormat  YYYY-MM
-    section Phase 1
-    Multi-line TODOs           :2024-02, 1M
-    Language-agnostic comments :2024-02, 1M
-    section Phase 2
-    Due Date support           :2024-03, 1M
-    GitHub Projects integration:2024-04, 1M
-    section Phase 3
-    Slack notifications        :2024-05, 1M
-    Weekly digest              :2024-05, 1M
-    section Phase 4
-    VSCode extension           :2024-07, 2M
+    title TODO-to-Issues Roadmap 2026
+    dateFormat YYYY-MM-DD
+    
+    section Phase 1 - Enhanced Parsing
+    Multi-line TODO support           :p1a, 2026-01-20, 4w
+    Language-agnostic comments        :p1b, after p1a, 6w
+    Inline code block detection       :p1c, after p1b, 3w
+    
+    section Phase 2 - Issue Management  
+    Due Date support                  :p2a, after p1c, 4w
+    GitHub Projects integration       :p2b, after p2a, 6w
+    Parent/Child issue linking        :p2c, after p2b, 4w
+    Re-open closed issues             :p2d, after p2c, 2w
+    
+    section Phase 3 - Notifications
+    Slack/Discord notifications       :p3a, after p2d, 4w
+    Weekly TODO digest                :p3b, after p3a, 3w
+    PR comment summary                :p3c, after p3b, 3w
+    
+    section Phase 4 - Developer Experience
+    Pre-commit hook                   :p4a, after p3c, 3w
+    CLI tool                          :p4b, after p4a, 6w
+    GitHub Action Marketplace         :p4c, after p4b, 3w
 ```
+
+### Estimated Timeline Summary
+
+| Phase | Features | Start | End | Hours |
+|-------|----------|-------|-----|-------|
+| **Phase 1** | Enhanced Parsing | Jan 2026 | Apr 2026 | ~13 hrs |
+| **Phase 2** | Issue Management | Apr 2026 | Jul 2026 | ~16 hrs |
+| **Phase 3** | Notifications | Aug 2026 | Oct 2026 | ~10 hrs |
+| **Phase 4** | Developer Experience | Oct 2026 | Dec 2026 | ~12 hrs |
+
+> **Total**: ~51 hours (1 hr/week × 51 weeks)
 
 ---
 
