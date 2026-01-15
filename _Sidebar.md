@@ -2,10 +2,10 @@
 
 **Getting Started**
 - [🏠 Home](Home)
-- [🚀 Getting Started](Getting-Started)
+- [🚀 Getting-Started](Getting-Started)
 
 **Reference**
-- [✏️ TODO Syntax Guide](TODO-Syntax-Guide)
+- [✏️ TODO-Syntax-Guide](TODO-Syntax-Guide)
 - [⚙️ Configuration](Configuration)
 
 **Advanced**
