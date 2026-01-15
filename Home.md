@@ -1,6 +1,7 @@
-# TODO-to-Issues Wiki
-
-Welcome to the official wiki for the **TODO-to-Issues Document Tool**.
+<img width="1000" height="500" alt="article-header Cg5259MX (1)" src="https://github.com/user-attachments/assets/7a4e3aef-b325-46b9-bcd2-ff003bdcd83e" />
+ 
+# [TODO-TO-ISSUES-DOCUMENTATION-TOOL](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL) Wiki
+Welcome to the official wiki for the **TODO-To-Issues-Documentation-Tool**.
 
 This wiki provides in-depth documentation, tutorials, and reference materials for using and extending the tool.
 
@@ -63,6 +64,6 @@ Code Comment → Workflow Trigger → Issue Creation/Update
 
 ## Getting Help
 
-- **Issues**: Report bugs or request features via [GitHub Issues](https://github.com/Kudakwashemaro/TODO-to-Issues-Doc-Tool/issues)
-- **Discussions**: Ask questions in [GitHub Discussions](https://github.com/Kudakwashemaro/TODO-to-Issues-Doc-Tool/discussions)
+- **Issues**: Report bugs or request features via [GitHub Issues](https://github.com/Kudakwashemaro/T[TODO-TO-ISSUES-DOCUMENTATION-TOOL](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL)/issues)
+- **Discussions**: Ask questions in [GitHub Discussions](https://github.com/Kudakwashemaro/[TODO-TO-ISSUES-DOCUMENTATION-TOOL](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL)/discussions)
 - **Contributing**: See [CONTRIBUTING.md](../CONTRIBUTING.md)
