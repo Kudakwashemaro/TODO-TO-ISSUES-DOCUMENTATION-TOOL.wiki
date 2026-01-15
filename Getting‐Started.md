@@ -6,7 +6,7 @@ This guide will help you set up the TODO-to-Issues workflow in your repository.
 
 ## Option 1: Use This Template (Recommended)
 
-1. Go to [TODO-to-Issues-Doc-Tool](https://github.com/Kudakwashemaro/TODO-to-Issues-Doc-Tool)
+1. Go to [TODO-TO-ISSUES-DOCUMENTATION-TOOL](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL)
 2. Click **"Use this template"** → **"Create a new repository"**
 3. Name your new repository and create it
 4. **Done!** The workflow is pre-configured
@@ -99,6 +99,6 @@ When you push code with TODOs:
 
 ## Next Steps
 
-- Read the [TODO Syntax Guide](TODO-Syntax-Guide.md) for all supported formats
-- Review [Configuration](Configuration.md) options
-- Check out the [Roadmap](Roadmap.md) for upcoming features
+- Read the [TODO Syntax Guide](TODO-Syntax-Guide) for all supported formats
+- Review [Configuration](Configuration) options
+- Check out the [Roadmap](Roadmap) for upcoming features

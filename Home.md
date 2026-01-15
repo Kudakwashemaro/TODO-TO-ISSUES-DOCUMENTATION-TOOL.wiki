@@ -11,12 +11,12 @@ This wiki provides in-depth documentation, tutorials, and reference materials fo
 
 | Page | Description |
 |------|-------------|
-| [Getting Started](Getting-Started.md) | How to use this template in your repository |
-| [TODO Syntax Guide](TODO-Syntax-Guide.md) | Complete reference for TODO formats and metadata |
-| [Configuration](Configuration.md) | All configuration options explained |
-| [Roadmap](Roadmap.md) | Planned features and improvements |
-| [Architecture](Architecture.md) | Technical design and code structure |
-| [FAQ](FAQ.md) | Frequently asked questions |
+| [Getting Started](Getting-Started) | How to use this template in your repository |
+| [TODO Syntax Guide](TODO-Syntax-Guide) | Complete reference for TODO formats and metadata |
+| [Configuration](Configuration) | All configuration options explained |
+| [Roadmap](Roadmap) | Planned features and improvements |
+| [Architecture](Architecture) | Technical design and code structure |
+| [FAQ](FAQ) | Frequently asked questions |
 
 ---
 
@@ -64,6 +64,6 @@ Code Comment → Workflow Trigger → Issue Creation/Update
 
 ## Getting Help
 
-- **Issues**: Report bugs or request features via [GitHub Issues](https://github.com/Kudakwashemaro/T[TODO-TO-ISSUES-DOCUMENTATION-TOOL](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL)/issues)
-- **Discussions**: Ask questions in [GitHub Discussions](https://github.com/Kudakwashemaro/[TODO-TO-ISSUES-DOCUMENTATION-TOOL](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL)/discussions)
-- **Contributing**: See [CONTRIBUTING.md](../CONTRIBUTING.md)
+- **Issues**: Report bugs or request features via [GitHub Issues](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL/issues)
+- **Discussions**: Ask questions in [GitHub Discussions](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL/discussions)
+- **Contributing**: See [CONTRIBUTING.md](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL/blob/main/CONTRIBUTING.md)

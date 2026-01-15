@@ -8,7 +8,7 @@
 
 Currently, only `#` comments are supported (Python, Ruby, Bash, etc.).
 
-Support for `//`, `/* */`, `--`, and `<!-- -->` is on the [Roadmap](Roadmap.md).
+Support for `//`, `/* */`, `--`, and `<!-- -->` is on the [Roadmap](Roadmap).
 
 ### Does this work with private repositories?
 
@@ -104,8 +104,8 @@ The user may not have push access to the repository, or the username is incorrec
 
 ### Can you add support for {feature}?
 
-Check the [Roadmap](Roadmap.md) first. If it's not there, open an issue with the `enhancement` label!
+Check the [Roadmap](Roadmap) first. If it's not there, open an issue with the `enhancement` label!
 
 ### Can I contribute?
 
-Absolutely! See [CONTRIBUTING.md](../CONTRIBUTING.md).
+Absolutely! See [CONTRIBUTING.md](https://github.com/Kudakwashemaro/TODO-TO-ISSUES-DOCUMENTATION-TOOL/blob/main/CONTRIBUTING.md).
